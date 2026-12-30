@@ -1,0 +1,10 @@
+export { alternatives, findAlternative } from "./alternatives.js";
+export { analyze } from "./analyze.js";
+export type { AnalyzeOptions } from "./analyze.js";
+export { formatBytes, parseSize } from "./format.js";
+export { formatHtml } from "./html.js";
+export { formatReport, shouldUseColor } from "./report.js";
+export { scan, ScanError } from "./scan.js";
+export { computeScore, gradeFor } from "./score.js";
+export { badgeUrl, formatShare } from "./share.js";
+export type * from "./types.js";
