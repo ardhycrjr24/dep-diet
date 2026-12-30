@@ -1,5 +1,6 @@
 # dep-diet
 
+[![CI](https://github.com/ardhycrjr24/dep-diet/actions/workflows/ci.yml/badge.svg)](https://github.com/ardhycrjr24/dep-diet/actions/workflows/ci.yml)
 ![license](https://img.shields.io/badge/license-MIT-blue)
 ![node](https://img.shields.io/badge/node-%3E%3D22.12-brightgreen)
 ![dependencies](https://img.shields.io/badge/dependencies-0-brightgreen)
@@ -169,6 +170,8 @@ The map lives in one file, [`src/alternatives.ts`](src/alternatives.ts). Add an 
 `kind` is `"native"` for a built-in and `"package"` for another npm package. Only add claims you are confident are accurate.
 
 ## Limitations
+
+The score of this project itself looks heavy. It has no runtime dependencies, but its dev dependencies (`typescript`, `vitest`) ship large native binaries that count toward `node_modules` size. Run `dep-diet --prod` to see the production-only result.
 
 - Sizes are bytes of files on disk, not install, download or bundle size. Your bundler may include far less (or more) of a package.
 - Nested `node_modules` are counted as separate packages. Symlinks are followed once per real path, and hardlinked files are counted once.

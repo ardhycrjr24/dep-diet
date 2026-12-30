@@ -5,7 +5,7 @@ Thanks for helping make dep-diet better.
 ## Setup
 
 ```sh
-git clone <your fork of dep-diet>
+git clone https://github.com/ardhycrjr24/dep-diet.git
 cd dep-diet
 npm ci
 npm run build

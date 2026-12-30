@@ -78,6 +78,7 @@ Add an object to the `alternatives` array in `src/alternatives.ts` (see the comm
 
 - Work on a branch and open a pull request. Never push directly to `main`.
 - Changes under `.github/workflows/` go through a PR only, never directly to `main`.
+- CI lives in `.github/workflows/ci.yml` and is added through a pull request. It is not on `main` until that PR is merged.
 - Use Conventional Commits: `feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`.
 - Run `npm run build` and `npm test` before every commit. Do not commit with failures.
 - Never commit `node_modules/` or `dist/`.
