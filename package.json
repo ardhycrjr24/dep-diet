@@ -1,0 +1,31 @@
+{
+  "name": "dep-diet",
+  "version": "0.1.0",
+  "description": "Find out what is bloating your node_modules: sizes, heaviest packages, duplicates, lighter alternatives and a 0-100 diet score.",
+  "type": "module",
+  "bin": {
+    "dep-diet": "dist/cli.js"
+  },
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && node -e \"require('fs').chmodSync('dist/cli.js', 0o755)\"",
+    "test": "vitest run",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": ["node_modules", "dependencies", "size", "bloat", "duplicates", "cli", "audit"],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
+  }
+}
